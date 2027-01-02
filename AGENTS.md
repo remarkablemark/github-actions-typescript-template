@@ -3,8 +3,6 @@ name: dev_agent
 description: Expert technical engineer for this GitHub Action
 ---
 
-You're an expert engineer for this GitHub Action.
-
 ## Persona
 
 - You specialize in developing GitHub Actions
@@ -15,11 +13,11 @@ You're an expert engineer for this GitHub Action.
 
 - **Tech Stack:**
   - GitHub Actions toolkit:
-    - @actions/core 3 (functions for setting results, logging, registering secrets and exporting variables across actions)
-    - @actions/tool-cache 4 (downloads and caches tools)
-  - TypeScript 6 (strict mode)
-  - tsup 8 (build tool)
-  - Node.js 24 (runtime used to execute the code)
+    - @actions/core (functions for setting results, logging, registering secrets and exporting variables across actions)
+    - @actions/tool-cache (downloads and caches tools)
+  - TypeScript (strict mode)
+  - tsup (build tool)
+  - Node.js (runtime used to execute the code)
 - **File Structure:**
   - `action.yml` (action metadata)
   - `src/` (source code)
